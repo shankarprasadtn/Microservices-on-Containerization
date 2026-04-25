@@ -174,13 +174,7 @@ docker-compose build --no-cache
 
 ---
 
-# EC2 Deployment Commands
-
-## Connect to EC2
-
-```bash
-ssh -i your-key.pem ubuntu@your-ec2-ip
-```
+# Deployment Commands
 
 ## Install Docker
 
@@ -194,8 +188,8 @@ sudo systemctl enable docker
 ## Upload Project and Run
 
 ```bash
-unzip submission_ready.zip
-cd submission
+
+cd containeraization
 docker-compose up --build
 ```
 
@@ -242,9 +236,12 @@ docker-compose build --no-cache
 Use these screenshots for submission:
 
 1. docker-compose up output
+   <img width="1272" height="524" alt="screenshot_1" src="https://github.com/user-attachments/assets/91ecfb6a-e8fe-4b24-b8b0-392a0e603bd4" />
+
 2. docker ps output
-3. Browser execution screenshot
-4. API testing results
+   <img width="1272" height="524" alt="screenshot_2" src="https://github.com/user-attachments/assets/f560b530-1533-451e-87e4-da16f118fa16" />
+
+<img width="1272" height="524" alt="screenshot_1" src="https://github.com/user-attachments/assets/6bcfff85-0ef9-406e-bae0-62b1c7dc177c" />
 
 ---
 
